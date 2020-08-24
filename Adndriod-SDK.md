@@ -24,7 +24,7 @@ For a safe side, a system variable can be set in the machine before creating any
     ![edit_path_android_home](https://user-images.githubusercontent.com/68421244/91012085-1d5ac600-e603-11ea-88bf-9e6ac1bc3820.PNG)
    * Click on `Ok`
 
-### Setup Android Emulator
+### Download Android SDK
 Once the installation is completed, follow the below steps to set up an emulator using the SDK manager.
 
  * Launch `Android Studio` 
@@ -38,5 +38,9 @@ Once the installation is completed, follow the below steps to set up an emulator
 
  * Click on `Ok` button and accept the terms, it will start downloading the components 
 
+### Setup Android Emulator
 
+ * Under Android Studio click on `Tools` from the top menu bar
+ * Select `AVD Manager` (One dialogue will appear)
+ * Click on `Create Virtual Device` button
   

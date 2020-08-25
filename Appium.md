@@ -13,7 +13,10 @@ There are two ways to install Appium server in the local machine.
  * Click on the `Start Server ... ` button to start the appium server
  
 ### Step by Step installation guide of Appium CLI
-    * Install [node.js](https://nodejs.org/en/download/)
-    * Install appium globally by running the command `npm install -g appium` on command prompt 
-    * Once installation has been completed then type `appium` to start the server
+ * Install [node.js](https://nodejs.org/en/download/)
+ * Install appium globally by running the command `npm install -g appium`  on command prompt
+ * Once installation has been completed then type `appium` to start the server
       ![appiumCLI](https://user-images.githubusercontent.com/68421244/91124732-84d54c00-e6bd-11ea-8898-dfc0a1dfd096.PNG)
+### Recommendation
+ * To execute the test on the local, Appium UI setup should be fine
+   
